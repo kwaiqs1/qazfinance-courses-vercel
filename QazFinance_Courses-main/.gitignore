@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+
+# Django
+db.sqlite3
+staticfiles/
+media/
+
+# Envs / secrets
+.env
+.env.*
+venv/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+
+# Vercel
+.vercel/

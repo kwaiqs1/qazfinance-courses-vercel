@@ -1,0 +1,10 @@
+# Vercel CLI ignore (safe defaults)
+venv/
+.venv/
+__pycache__/
+*.pyc
+.idea/
+.env
+*.sqlite3
+*.log
+.DS_Store
